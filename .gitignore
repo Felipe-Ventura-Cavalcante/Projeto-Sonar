@@ -1,0 +1,6 @@
+# Variáveis de ambiente com credenciais (o modelo é Minha API/.env.example)
+.env
+.env.dev
+
+# Arquivos temporários do Office, criados enquanto um .docx ou .xlsx está aberto
+~$*
